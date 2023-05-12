@@ -1,13 +1,13 @@
-First NN in notebook(ViViT):
-Test accuracy: 60.22%
-Test recall: 95.83%
-Test precision: 61.46%
+First NN in notebook(ViViT):\
+Test accuracy: 60.22%\
+Test recall: 95.83%\
+Test precision: 61.46%\
 Test F1: 73.1%
 
-Second NN in notebook(CNN-RNN):
-Test accuracy: 73.22%
-Test recall: soon..
-Test precision: soon..
+Second NN in notebook(CNN-RNN):\
+Test accuracy: 73.22%\
+Test recall: soon..\
+Test precision: soon..\
 Test F1: soon..
 
 Если будем использовать это решение, то нам нужно протестировать и разметить видео в таком формате: 1c, 5c, 10с для детектирования драки(поиск оптимального 'фрейма' для того, чтобы модель считывала контекст движений).
