@@ -1,4 +1,4 @@
-First NN in notebook(ViViT):\
+![](https://imgur.com/8OKLZor)First NN in notebook(ViViT):\
 Test accuracy: 60.22%\
 Test recall: 95.83%\
 Test precision: 61.46%\
