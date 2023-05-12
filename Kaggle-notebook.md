@@ -16,3 +16,5 @@ Test F1: 75.17%
 Тогда мы сможем выдавать таймкода видоса и сам фрагмент, где у нас происходит драка, если она действительно происходит.
 
 ![Metrics](https://i.imgur.com/8OKLZor.jpg)
+
+![Metrics](https://i.imgur.com/jRSLYlQ.jpg)
