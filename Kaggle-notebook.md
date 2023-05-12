@@ -1,4 +1,4 @@
-![](https://imgur.com/8OKLZor)First NN in notebook(ViViT):\
+First NN in notebook(ViViT):\
 Test accuracy: 60.22%\
 Test recall: 95.83%\
 Test precision: 61.46%\
@@ -15,3 +15,4 @@ Test F1: 75.17%
 
 Тогда мы сможем выдавать таймкода видоса и сам фрагмент, где у нас происходит драка, если она действительно происходит.
 
+![Metrics](https://imgur.com/8OKLZor)![](https://imgur.com/8OKLZor)
